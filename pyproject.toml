@@ -31,7 +31,6 @@ dependencies = [
 
 [project.optional-dependencies]
 fipy = ["fipy>=3.4"]
-fenics = ["fenics-dolfinx>=0.7"]
 pinn = ["torch>=2.0"]
 meshing = ["gmsh>=4.11", "meshio>=5.3"]
 viz3d = ["pyvista>=0.40"]
