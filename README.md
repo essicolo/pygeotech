@@ -25,6 +25,7 @@ pip install -e ".[fipy]"       # FiPy finite-volume solver
 pip install -e ".[pinn]"       # PyTorch PINN solver
 pip install -e ".[meshing]"    # gmsh + meshio
 pip install -e ".[viz3d]"      # PyVista 3-D visualization
+pip install -e ".[stratigraphy]" # scikit-learn borehole clustering
 pip install -e ".[dev]"        # pytest + coverage
 pip install -e ".[all]"        # everything
 ```
