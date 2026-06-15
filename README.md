@@ -9,7 +9,7 @@ A modular Python package for modeling coupled processes in geotechnical engineer
 - **Boundaries** -- Dirichlet, Neumann, Robin, Seepage, and Cauchy boundary conditions; composable locator predicates (`top() & x_less_than(40)`); time-varying BCs; internal sources (wells, drains).
 - **Physics** -- Darcy (saturated steady-state), Richards (unsaturated transient), solute transport, heat transfer, solid mechanics, SVAT.
 - **Coupling** -- Sequential, iterative, and monolithic multiphysics coupling strategies.
-- **Solvers** -- FiPy (finite volume), FEniCS (finite element), PINN (physics-informed neural networks), analytical solutions; built-in sparse direct solver for Darcy.
+- **Solvers** -- FiPy (finite volume), PINN (physics-informed neural networks), analytical solutions; built-in sparse direct solver for Darcy.
 - **Time stepping** -- Fixed and adaptive time steppers; implicit, explicit, and Crank-Nicolson schemes.
 - **Post-processing** -- Gradient / velocity computation, point and line probes, flux integrals, VTK/CSV export.
 - **Visualization** -- 2-D contour plots with streamlines; 3-D interactive visualization via PyVista.
@@ -25,6 +25,7 @@ pip install -e ".[fipy]"       # FiPy finite-volume solver
 pip install -e ".[pinn]"       # PyTorch PINN solver
 pip install -e ".[meshing]"    # gmsh + meshio
 pip install -e ".[viz3d]"      # PyVista 3-D visualization
+pip install -e ".[stratigraphy]" # scikit-learn borehole clustering
 pip install -e ".[dev]"        # pytest + coverage
 pip install -e ".[all]"        # everything
 ```
@@ -107,7 +108,7 @@ pygeotech/
 ├── boundaries/     # BCs, locators, time-varying, internal sources
 ├── physics/        # Darcy, Richards, transport, heat, mechanics, SVAT
 ├── coupling/       # Sequential, iterative, monolithic coupling
-├── solvers/        # FiPy, FEniCS, PINN, analytical backends
+├── solvers/        # FiPy, PINN, analytical backends
 ├── time/           # Steppers and temporal schemes
 ├── postprocess/    # Derived fields, probes, integrals, export
 ├── visualization/  # 2-D and 3-D plotting
